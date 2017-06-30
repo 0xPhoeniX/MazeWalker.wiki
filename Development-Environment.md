@@ -1,0 +1,17 @@
+## Maze Tracer
+
+The development environment consists of:
+
+1. Visual Studio 2010
+2. [Pin SDK](https://software.intel.com/en-us/articles/pin-a-binary-instrumentation-tool-downloads) (v2.14 kit 71293)
+    - the Pin SDK must be installed into `[source dir]/Pin` and include at minimum `ia32`, `intel64` and `source` directories
+
+Currently, the `Release` profile is the only one that was setup and should be able to build the final `Tracer`. The most tested build profile is for the 32 bit arch, but x64 profile exists too, but was not extensively tested.
+
+## MazeUI
+
+The UI is an IDAPython plugin.
+
+Dependencies:
+
+* Sark
