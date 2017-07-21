@@ -16,3 +16,19 @@ The UI is an IDAPython plugin.
 Dependencies:
 
 * Sark
+
+## Source structure
+
+```
++ MazeWalker
+  |
+   - - - MazeTracer
+     |
+      - - - Pin - PIN's files must be extracted here.
+     |
+      - - - PyScripts - API analysis scripts that are loaded during sample analysis
+     |
+      - - - src - actual monitoring code
+  |
+   - - - MazeUI - IDA Python plugin to load the MazeTracer results into IDA
+```
