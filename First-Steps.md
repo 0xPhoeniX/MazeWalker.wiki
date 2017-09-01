@@ -2,6 +2,8 @@
 
 MazeWalker is all about doing static analysis, but before that, a runtime information must be collected with the help of MazeTracer. Once that information acquired, it should be imported into IDA where the real analysis commence.
 
+**MazeTracer** could be found in [releases](https://github.com/0xPhoeniX/MazeWalker/releases) section. Unpack the archive inside your research VM. Open command prompt and move to the extracted directory. Once there, you can follow the following steps.
+
 ### MazeTracer Parameters
 
 - `-cfg` - path to the configuration file
@@ -98,6 +100,8 @@ The convention is latter used to assist the data loading into IDA and should not
 
 ### Loading runtime info into IDA
 
+Grab one of the versions (preferably the latest) of **MazeUI** from [releases](https://github.com/0xPhoeniX/MazeWalker/releases) section. Extract the archive follow further instructions down below. 
+
 - Load analysis target into IDA. For example, let's load `3_400000_66000_3160.mz`. 
 
 - Next step, is to load `MazeUI` plugin (```File->Script File->path to mazeui.py```).
@@ -107,7 +111,6 @@ The convention is latter used to assist the data loading into IDA and should not
 - Finally, by pressing on ![image-3](images/add-icon.png), load the right runtime info file - `maze_walk_3160.json`. It could be identified by the PID of the process from which originates the loaded memory file. The final result should be as following:
 
 <p align="center"><img src="images/final.png"/></p>
-
 
 
 
